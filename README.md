@@ -1,9 +1,7 @@
 # WineSpeed
 
-WineSpeed is a Minecraft 1.12.2 Forge mod being developed to apply
-Level Up! Reloaded's Brewing Speed skill to Rustic brewing. This initial
-scaffold declares both dependencies; binding and acceleration are not
-implemented yet.
+WineSpeed is a Minecraft 1.12.2 Forge mod that applies
+Level Up! Reloaded's Brewing Speed skill to Rustic brewing. 
 
 ## Building
 
@@ -42,7 +40,3 @@ Attribution-NonCommercial 4.0 International license. See `LICENSE`.
 Rustic is credited to the-realest-stu in its supplied jar. Level Up!
 Reloaded is credited to BeetoGuy. Both projects remain the work of their
 respective authors.
-
-The pack launcher and headless display scripts were adapted from
-[Dino-Yoshi's Immersive Enchanting Legacy](https://github.com/Dino-Yoshi/immersive-enchanting-legacy)
-under CC BY-NC 4.0.
