@@ -59,7 +59,7 @@ jar {
 
 spotless {
     java {
-        target 'src/*/java/**/*.java'
+        target 'src/*/java/**/*.java', 'scripts/pack-run/helper/src/main/java/**/*.java'
         googleJavaFormat('1.35.0')
     }
 }
