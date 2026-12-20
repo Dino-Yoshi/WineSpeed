@@ -1,0 +1,11 @@
+[{
+  "modid": "${modid}",
+  "name": "${mod_name}",
+  "version": "${mod_version}",
+  "mcversion": "1.12.2",
+  "description": "Brewing speed integration for Rustic and Level Up! Reloaded. Development scaffold.",
+  "authorList": ["Dino-Yoshi"],
+  "credits": "Rustic by the-realest-stu; Level Up! Reloaded by BeetoGuy.",
+  "url": "",
+  "logoFile": ""
+}]
